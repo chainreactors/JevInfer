@@ -129,3 +129,8 @@ provider declares.
 
 `tests/test_extensions.py` shows an external adapter, model profile, recipe and
 provider registered without modifying JevInfer.
+
+For a worked example with a separate answer-code head, see
+[D3-Mini text scoring on GB10](../examples/d3_mini/README.md). The example
+registers its own profile and backend and prepares only the projections
+that need NVFP4 packs.
